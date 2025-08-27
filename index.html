@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omnifood 🌿</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">Omnifood 🌱</div>
+
+        <ul class="nav-links">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="btn-order">Order Now</button>
+
+        <div class="menu-icon">☰</div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div class="hero-text">
+          <h1>Healthy. Vegan. Satvic. Delivered to You 🍲</h1>
+          <p>
+            Fresh, plant-based meals — eco-friendly, cruelty-free & delicious 🌸
+          </p>
+          <button class="btn-cta">Get Started</button>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.jpg" alt="Delicious vegan meal flatlay" />
+        </div>
+      </section>
+
+      <section id="how">
+        <h2>How Omnifood Works 🌿</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="icon">📋</div>
+            <h3>1. Choose a Plan</h3>
+            <p>
+              Select your favorite vegan meal plan that suits your lifestyle.
+            </p>
+          </div>
+          <div class="step">
+            <div class="icon">👩‍🍳</div>
+            <h3>2. We Cook Fresh</h3>
+            <p>Our chefs prepare satvic, cruelty-free meals every day.</p>
+          </div>
+          <div class="step">
+            <div class="icon">🌱</div>
+            <h3>3. Enjoy Healthy Food</h3>
+            <p>Receive your meals and enjoy mindful, eco-friendly eating.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu">
+        <h2>Our Plant-Based Menu 🍴</h2>
+        <div class="menu-grid">
+          <article class="menu-item">
+            <img src="images/menu1.jpg" alt="Khichdi Bowl" />
+            <h3>Satvic Khichdi 🍚</h3>
+            <p>
+              Comforting lentil & rice dish with seasonal veggies, light &
+              healing.
+            </p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu2.jpg" alt="Vegetable Curry" />
+            <h3>Coconut Veg Curry 🍛</h3>
+            <p>
+              Creamy coconut curry with fresh seasonal vegetables, onion-free &
+              garlic-free.
+            </p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu3.jpg" alt="Bhakri" />
+            <h3>Bhakri 🫓</h3>
+            <p>Traditional millet flatbread, wholesome & nourishing.</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu4.jpg" alt="Rava Idli" />
+            <h3>Rava Idli 🥥</h3>
+            <p>
+              Soft, fluffy rava idlis served with coconut chutney — wholesome &
+              light.
+            </p>
+          </article>
+        </div>
+
+        <div class="menu-more">
+          <a href="#fullmenu" class="see-more-link">View full menu →</a>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <h2>What Our Customers Say 💬</h2>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p>
+              “Omnifood changed my life! Healthy and cruelty-free meals every
+              day 🌿💚”
+            </p>
+            <div class="testimonial-footer">
+              <span class="stars">⭐⭐⭐⭐⭐</span>
+              <cite>- Ananya</cite>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>“I love the satvic meals, so fresh and energizing ✨”</p>
+            <div class="testimonial-footer">
+              <span class="stars">⭐⭐⭐⭐⭐</span>
+              <cite>- Rohan</cite>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>“Best decision ever! I feel lighter and more energetic 🌸”</p>
+            <div class="testimonial-footer">
+              <span class="stars">⭐⭐⭐⭐⭐</span>
+              <cite>- Meera</cite>
+            </div>
+          </article>
+        </div>
+
+        <div class="testimonials-more">
+          <a href="#">See more reviews →</a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Get in Touch 📩</h2>
+        <form id="contactForm">
+          <label for="name">Name:</label>
+          <input type="text" id="name" required />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" required />
+
+          <label for="message">Message:</label>
+          <textarea id="message" required></textarea>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Omnifood 🌱 | Vegan • Cruelty-Free • Eco-Friendly</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
